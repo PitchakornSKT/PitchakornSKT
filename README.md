@@ -54,6 +54,6 @@
 ---
 
 ## 📫 Get in touch
-- 📧 Email: pitchakorn.sa@kkumail.com  
+- 📧 Email: pitchakornskt@gmail.com
 - 🔗 LinkedIn: 
 - 🌐 Portfolio: [pitchakornskt.github.io/profile.io](https://pitchakornskt.github.io/profile.io/)  
